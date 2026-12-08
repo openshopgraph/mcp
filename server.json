@@ -2,34 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.openshopgraph/mcp",
   "title": "OpenShopGraph",
-  "description": "Source-dated facts on online shops for AI agents and buyers: returns, shipping, payment, trust.",
+  "description": "Source-dated facts on online shops: returns, shipping, payment. Coupons with checkout test.",
   "websiteUrl": "https://openshopgraph.com",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icons": [
     {
       "src": "https://openshopgraph.com/icon.png",
       "mimeType": "image/png",
-      "sizes": [
-        "512x512"
-      ]
-    }
-  ],
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "@openshopgraph/mcp",
-      "version": "0.1.3",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
-        {
-          "name": "OSG_API_TOKEN",
-          "description": "Optional operator key. Not needed for the public read-only tools.",
-          "isRequired": false,
-          "isSecret": true
-        }
-      ]
+      "sizes": ["512x512"]
     }
   ],
   "remotes": [
@@ -39,7 +19,7 @@
       "headers": [
         {
           "name": "x-api-token",
-          "description": "Optional operator key. Not needed for the public read-only tools; anonymous clients see only those.",
+          "description": "Optional per-consumer OpenShopGraph API key, issued on request. No key is needed for find_shop, list_categories, get_shop, list_coupons, get_shop_policies and get_shipping_policy: these six tools are all that tools/list shows (UCP permissionless read access). A key unlocks further tools that are not publicly listed. An invalid key on tools/call is rejected with HTTP 401.",
           "isRequired": false,
           "isSecret": true
         }

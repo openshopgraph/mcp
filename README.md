@@ -142,3 +142,11 @@ Every fact carries `checked_at` and `source`. A fact that was not collected says
 ## License
 
 Code: MIT. Data: CC BY 4.0, attribute "OpenShopGraph, https://openshopgraph.com". See [LICENSE](LICENSE) (code) and [DATA-LICENSE.md](DATA-LICENSE.md) (data).
+
+## Gemini CLI
+
+```
+gemini extensions install https://github.com/openshopgraph/mcp
+```
+
+Connects the remote server `https://api.openshopgraph.com/mcp` (read-only, no account). Then ask, for example: "What does zalando.de state about returns, and when was it checked?"
