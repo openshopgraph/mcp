@@ -1,0 +1,11 @@
+{
+  "name": "openshopgraph",
+  "version": "1.0.0",
+  "description": "What online shops state about returns, shipping and payment, with check date and source where collected. Read-only remote MCP server, no account.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "openshopgraph": {
+      "httpUrl": "https://api.openshopgraph.com/mcp?ref=gemini"
+    }
+  }
+}
